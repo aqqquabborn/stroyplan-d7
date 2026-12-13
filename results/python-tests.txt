@@ -1,0 +1,28 @@
+test_capacity_two_units (test_engine.EngineTests.test_capacity_two_units) ... ok
+test_chain (test_engine.EngineTests.test_chain) ... ok
+test_freed_resource_same_instant (test_engine.EngineTests.test_freed_resource_same_instant) ... ok
+test_parallel_join (test_engine.EngineTests.test_parallel_join) ... ok
+test_reject_bad_inputs (test_engine.EngineTests.test_reject_bad_inputs) ... ok
+test_release (test_engine.EngineTests.test_release) ... ok
+test_resource_contention (test_engine.EngineTests.test_resource_contention) ... ok
+test_risk_reproducibility (test_engine.EngineTests.test_risk_reproducibility) ... ok
+test_calculation_and_baseline_preserve_custom_capacity (test_final.CustomModelTests.test_calculation_and_baseline_preserve_custom_capacity) ... ok
+test_delivery_delay_with_implicit_duration_bounds (test_final.CustomModelTests.test_delivery_delay_with_implicit_duration_bounds) ... ok
+test_domain_without_demo_resource_names (test_final.CustomModelTests.test_domain_without_demo_resource_names) ... ok
+test_override_does_not_change_other_resources_or_baseline (test_final.CustomModelTests.test_override_does_not_change_other_resources_or_baseline) ... ok
+test_scenario_preserves_model_settings_without_overrides (test_final.CustomModelTests.test_scenario_preserves_model_settings_without_overrides) ... ok
+test_bad_requests (test_project.ProjectTests.test_bad_requests) ... ok
+test_calculation_export (test_project.ProjectTests.test_calculation_export) ... ok
+test_interventions (test_project.ProjectTests.test_interventions) ... ok
+test_known_dataset_and_capacity_invariants (test_project.ProjectTests.test_known_dataset_and_capacity_invariants) ... ok
+test_exact_enumerator_hand_cases (test_review.IndependentEnumerationTests.test_exact_enumerator_hand_cases) ... ok
+test_exact_predecessor_completion (test_review.ReviewTests.test_exact_predecessor_completion) ... ok
+test_no_future_duration_in_priority (test_review.ReviewTests.test_no_future_duration_in_priority) ... ok
+test_original_baseline_after_edit (test_review.ReviewTests.test_original_baseline_after_edit) ... ok
+test_risk_bound_limit_validated_upfront (test_review.ReviewTests.test_risk_bound_limit_validated_upfront) ... ok
+test_risk_uses_nominal_priority (test_review.ReviewTests.test_risk_uses_nominal_priority) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.083s
+
+OK

@@ -1,0 +1,257 @@
+{
+  "name": "Ремонт двухкомнатного помещения",
+  "description": "Вымышленный учебный объект. Длительности и ставки — допущения, не строительные нормативы.",
+  "deadline": 22,
+  "overhead_per_day": 9000,
+  "resources": {
+    "manager": {
+      "name": "Прораб",
+      "capacity": 1,
+      "rate": 5000,
+      "standby_per_extra": 0
+    },
+    "general": {
+      "name": "Общестроительная бригада",
+      "capacity": 1,
+      "rate": 7000,
+      "standby_per_extra": 0
+    },
+    "electric": {
+      "name": "Электрики",
+      "capacity": 1,
+      "rate": 6000,
+      "standby_per_extra": 1500
+    },
+    "plumber": {
+      "name": "Сантехники",
+      "capacity": 1,
+      "rate": 6000,
+      "standby_per_extra": 0
+    },
+    "finish": {
+      "name": "Отделочники",
+      "capacity": 1,
+      "rate": 6500,
+      "standby_per_extra": 1800
+    },
+    "tiler": {
+      "name": "Плиточники",
+      "capacity": 1,
+      "rate": 6500,
+      "standby_per_extra": 0
+    }
+  },
+  "tasks": [
+    {
+      "id": "A",
+      "name": "Обмер и согласование",
+      "duration": 1,
+      "optimistic": 0.75,
+      "pessimistic": 1.5,
+      "predecessors": [],
+      "resource": "manager",
+      "units": 1,
+      "release": 0
+    },
+    {
+      "id": "B",
+      "name": "Ожидание поставки плитки",
+      "duration": 8,
+      "optimistic": 6,
+      "pessimistic": 12,
+      "predecessors": [
+        "A"
+      ],
+      "resource": null,
+      "units": 1,
+      "release": 0
+    },
+    {
+      "id": "C",
+      "name": "Демонтаж",
+      "duration": 2,
+      "optimistic": 1.5,
+      "pessimistic": 3,
+      "predecessors": [
+        "A"
+      ],
+      "resource": "general",
+      "units": 1,
+      "release": 0
+    },
+    {
+      "id": "D",
+      "name": "Подготовка перегородок",
+      "duration": 3,
+      "optimistic": 2,
+      "pessimistic": 4.5,
+      "predecessors": [
+        "C"
+      ],
+      "resource": "general",
+      "units": 1,
+      "release": 0
+    },
+    {
+      "id": "E",
+      "name": "Электрика: комната 1",
+      "duration": 2,
+      "optimistic": 1.5,
+      "pessimistic": 3,
+      "predecessors": [
+        "D"
+      ],
+      "resource": "electric",
+      "units": 1,
+      "release": 0
+    },
+    {
+      "id": "F",
+      "name": "Сантехническая разводка",
+      "duration": 2,
+      "optimistic": 1.5,
+      "pessimistic": 3,
+      "predecessors": [
+        "D"
+      ],
+      "resource": "plumber",
+      "units": 1,
+      "release": 0
+    },
+    {
+      "id": "G",
+      "name": "Электрика: комната 2",
+      "duration": 2,
+      "optimistic": 1.5,
+      "pessimistic": 3,
+      "predecessors": [
+        "D"
+      ],
+      "resource": "electric",
+      "units": 1,
+      "release": 0
+    },
+    {
+      "id": "H",
+      "name": "Штукатурка: комната 1",
+      "duration": 3,
+      "optimistic": 2,
+      "pessimistic": 4,
+      "predecessors": [
+        "E",
+        "F"
+      ],
+      "resource": "finish",
+      "units": 1,
+      "release": 0
+    },
+    {
+      "id": "I",
+      "name": "Штукатурка: комната 2",
+      "duration": 3,
+      "optimistic": 2,
+      "pessimistic": 4,
+      "predecessors": [
+        "G"
+      ],
+      "resource": "finish",
+      "units": 1,
+      "release": 0
+    },
+    {
+      "id": "J",
+      "name": "Сушка: комната 1",
+      "duration": 2,
+      "optimistic": 1.5,
+      "pessimistic": 3,
+      "predecessors": [
+        "H"
+      ],
+      "resource": null,
+      "units": 1,
+      "release": 0
+    },
+    {
+      "id": "K",
+      "name": "Сушка: комната 2",
+      "duration": 2,
+      "optimistic": 1.5,
+      "pessimistic": 3,
+      "predecessors": [
+        "I"
+      ],
+      "resource": null,
+      "units": 1,
+      "release": 0
+    },
+    {
+      "id": "L",
+      "name": "Укладка плитки",
+      "duration": 2,
+      "optimistic": 1.5,
+      "pessimistic": 3,
+      "predecessors": [
+        "J",
+        "B"
+      ],
+      "resource": "tiler",
+      "units": 1,
+      "release": 0
+    },
+    {
+      "id": "M",
+      "name": "Покраска: комната 1",
+      "duration": 2,
+      "optimistic": 1.5,
+      "pessimistic": 3,
+      "predecessors": [
+        "J"
+      ],
+      "resource": "finish",
+      "units": 1,
+      "release": 0
+    },
+    {
+      "id": "N",
+      "name": "Покраска: комната 2",
+      "duration": 2,
+      "optimistic": 1.5,
+      "pessimistic": 3,
+      "predecessors": [
+        "K"
+      ],
+      "resource": "finish",
+      "units": 1,
+      "release": 0
+    },
+    {
+      "id": "O",
+      "name": "Чистовой электромонтаж",
+      "duration": 1,
+      "optimistic": 0.75,
+      "pessimistic": 1.5,
+      "predecessors": [
+        "M",
+        "N",
+        "L"
+      ],
+      "resource": "electric",
+      "units": 1,
+      "release": 0
+    },
+    {
+      "id": "P",
+      "name": "Проверка и приёмка",
+      "duration": 1,
+      "optimistic": 0.75,
+      "pessimistic": 1.5,
+      "predecessors": [
+        "O"
+      ],
+      "resource": "manager",
+      "units": 1,
+      "release": 0
+    }
+  ],
+  "scope_note": "Плитка L укладывается во входной зоне, покраска M — в комнате 1. Зоны доступны независимо; параллельная работа допустима. Готовность основания входной зоны условно привязана к окончанию J. Пространственная вместимость отдельно не моделируется."
+}

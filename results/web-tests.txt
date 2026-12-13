@@ -1,0 +1,13 @@
+✔ initial request honors the loaded deadline and resource capacities (33.445458ms)
+✔ a positive fractional deadline reaches calculation (0.68425ms)
+✔ reset and resource presets are relative to the loaded model (1.367708ms)
+✔ unrelated domains do not send demo-specific resource overrides (0.42675ms)
+✔ long Cyrillic models export the displayed result without a GET payload (2.048708ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1091.634125

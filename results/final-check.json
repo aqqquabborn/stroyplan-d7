@@ -1,0 +1,15 @@
+{
+  "version": "v1.0.1",
+  "date": "2026-12-13",
+  "main_runs": 35000,
+  "full_results_match_audited_baseline": true,
+  "delay3_changed_pairs": 13,
+  "exact_optima": {
+    "base": 20,
+    "finish2": 19,
+    "electric2": 20,
+    "delay8": 21
+  },
+  "shortest_and_slack_same_durations": true,
+  "bpsimulator_json_unchanged": true
+}

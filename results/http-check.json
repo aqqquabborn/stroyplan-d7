@@ -1,0 +1,53 @@
+[
+  {
+    "check": "/",
+    "status": 200
+  },
+  {
+    "check": "/app.js",
+    "status": 200
+  },
+  {
+    "check": "/style.css",
+    "status": 200
+  },
+  {
+    "check": "/api/project",
+    "status": 200
+  },
+  {
+    "check": "/missing",
+    "status": 404
+  },
+  {
+    "check": "/api/export",
+    "status": 404
+  },
+  {
+    "check": "custom capacity and deadline",
+    "status": 200,
+    "duration": 19
+  },
+  {
+    "check": "long model calculation",
+    "status": 200,
+    "tasks": 16
+  },
+  {
+    "check": "CSV UTF-8, quotes, multiline names",
+    "status": 200,
+    "rows": 17
+  },
+  {
+    "check": "{'runs': 0}",
+    "status": 400
+  },
+  {
+    "check": "{'options': {'delivery_delay': -1}}",
+    "status": 400
+  },
+  {
+    "check": "foreign origin",
+    "status": 403
+  }
+]

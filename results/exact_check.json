@@ -1,0 +1,298 @@
+[
+  {
+    "id": "base",
+    "heuristic": 20.0,
+    "exact": {
+      "optimum": 20,
+      "schedule": {
+        "A": {
+          "start": 0,
+          "finish": 1
+        },
+        "C": {
+          "start": 1,
+          "finish": 3
+        },
+        "D": {
+          "start": 3,
+          "finish": 6
+        },
+        "G": {
+          "start": 6,
+          "finish": 8
+        },
+        "B": {
+          "start": 8,
+          "finish": 16
+        },
+        "E": {
+          "start": 8,
+          "finish": 10
+        },
+        "F": {
+          "start": 8,
+          "finish": 10
+        },
+        "I": {
+          "start": 8,
+          "finish": 11
+        },
+        "H": {
+          "start": 11,
+          "finish": 14
+        },
+        "K": {
+          "start": 11,
+          "finish": 13
+        },
+        "J": {
+          "start": 14,
+          "finish": 16
+        },
+        "N": {
+          "start": 14,
+          "finish": 16
+        },
+        "L": {
+          "start": 16,
+          "finish": 18
+        },
+        "M": {
+          "start": 16,
+          "finish": 18
+        },
+        "O": {
+          "start": 18,
+          "finish": 19
+        },
+        "P": {
+          "start": 19,
+          "finish": 20
+        }
+      },
+      "states": 1664
+    }
+  },
+  {
+    "id": "finish2",
+    "heuristic": 19.0,
+    "exact": {
+      "optimum": 19,
+      "schedule": {
+        "A": {
+          "start": 0,
+          "finish": 1
+        },
+        "C": {
+          "start": 1,
+          "finish": 3
+        },
+        "D": {
+          "start": 3,
+          "finish": 6
+        },
+        "B": {
+          "start": 6,
+          "finish": 14
+        },
+        "E": {
+          "start": 6,
+          "finish": 8
+        },
+        "F": {
+          "start": 8,
+          "finish": 10
+        },
+        "G": {
+          "start": 8,
+          "finish": 10
+        },
+        "H": {
+          "start": 10,
+          "finish": 13
+        },
+        "I": {
+          "start": 10,
+          "finish": 13
+        },
+        "J": {
+          "start": 13,
+          "finish": 15
+        },
+        "K": {
+          "start": 13,
+          "finish": 15
+        },
+        "L": {
+          "start": 15,
+          "finish": 17
+        },
+        "M": {
+          "start": 15,
+          "finish": 17
+        },
+        "N": {
+          "start": 15,
+          "finish": 17
+        },
+        "O": {
+          "start": 17,
+          "finish": 18
+        },
+        "P": {
+          "start": 18,
+          "finish": 19
+        }
+      },
+      "states": 2147
+    }
+  },
+  {
+    "id": "electric2",
+    "heuristic": 20.0,
+    "exact": {
+      "optimum": 20,
+      "schedule": {
+        "A": {
+          "start": 0,
+          "finish": 1
+        },
+        "C": {
+          "start": 1,
+          "finish": 3
+        },
+        "D": {
+          "start": 3,
+          "finish": 6
+        },
+        "G": {
+          "start": 6,
+          "finish": 8
+        },
+        "B": {
+          "start": 8,
+          "finish": 16
+        },
+        "E": {
+          "start": 8,
+          "finish": 10
+        },
+        "F": {
+          "start": 8,
+          "finish": 10
+        },
+        "I": {
+          "start": 8,
+          "finish": 11
+        },
+        "H": {
+          "start": 11,
+          "finish": 14
+        },
+        "K": {
+          "start": 11,
+          "finish": 13
+        },
+        "J": {
+          "start": 14,
+          "finish": 16
+        },
+        "N": {
+          "start": 14,
+          "finish": 16
+        },
+        "L": {
+          "start": 16,
+          "finish": 18
+        },
+        "M": {
+          "start": 16,
+          "finish": 18
+        },
+        "O": {
+          "start": 18,
+          "finish": 19
+        },
+        "P": {
+          "start": 19,
+          "finish": 20
+        }
+      },
+      "states": 1680
+    }
+  },
+  {
+    "id": "delay8",
+    "heuristic": 21.0,
+    "exact": {
+      "optimum": 21,
+      "schedule": {
+        "A": {
+          "start": 0,
+          "finish": 1
+        },
+        "B": {
+          "start": 1,
+          "finish": 17
+        },
+        "C": {
+          "start": 1,
+          "finish": 3
+        },
+        "D": {
+          "start": 3,
+          "finish": 6
+        },
+        "G": {
+          "start": 6,
+          "finish": 8
+        },
+        "E": {
+          "start": 8,
+          "finish": 10
+        },
+        "I": {
+          "start": 8,
+          "finish": 11
+        },
+        "F": {
+          "start": 10,
+          "finish": 12
+        },
+        "H": {
+          "start": 12,
+          "finish": 15
+        },
+        "K": {
+          "start": 12,
+          "finish": 14
+        },
+        "J": {
+          "start": 15,
+          "finish": 17
+        },
+        "N": {
+          "start": 15,
+          "finish": 17
+        },
+        "L": {
+          "start": 17,
+          "finish": 19
+        },
+        "M": {
+          "start": 17,
+          "finish": 19
+        },
+        "O": {
+          "start": 19,
+          "finish": 20
+        },
+        "P": {
+          "start": 20,
+          "finish": 21
+        }
+      },
+      "states": 2002
+    }
+  }
+]

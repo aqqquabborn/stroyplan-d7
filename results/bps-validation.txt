@@ -1,0 +1,6 @@
+Контрольные запуски на https://www.bpsimulator.com/run/
+Старт 09:00, горизонт 30 min, одна заявка.
+01_base.json: Task 1 finished 09:20:00, Average time 00:20:00.
+02_finish2.json: Task 1 finished 09:19:00, Average time 00:19:00.
+03_delay8.json: Task 1 finished 09:21:00, Average time 00:21:00.
+Числа прочитаны из видимой контрольной точки браузерной модели. Сравнение денежных агрегатов BPsimulator с полной стоимостью проекта не выполнялось.

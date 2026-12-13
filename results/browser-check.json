@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-13",
+  "base": {
+    "crew": "1",
+    "deadline": "22",
+    "duration": "20 дн."
+  },
+  "custom": {
+    "deadline": "20",
+    "crew": "2",
+    "duration": "19 дн.",
+    "delta": "Как в исходном плане"
+  },
+  "custom_reset": {
+    "deadline": "20",
+    "crew": "2",
+    "duration": "19 дн."
+  },
+  "edited_A": {
+    "duration": "24 дн.",
+    "delta": "+4 дн. к исходному плану"
+  },
+  "console_errors": [],
+  "fractional_deadline": {
+    "deadline": "0.5",
+    "duration": "20 дн.",
+    "minimum": "0",
+    "status": "Рассчитано · 16 работ · 5000 прогонов · seed 430912"
+  }
+}
