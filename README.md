@@ -1,6 +1,6 @@
 # Календарное планирование строительных работ
 
-ИДЗ 2026_D7. Учебный проект 2026_D7. Версия `v1.0.1`.
+ИДЗ 2026_D7. Учебный проект 2026_D7. Версия `v1.0.2`.
 
 Лабораторный комплекс для сравнения сроков ремонта при ограниченных ресурсах.
 Локальное приложение показывает диаграмму Ганта, ожидание бригад, затраты и
@@ -135,6 +135,9 @@ CSV — в UTF-8 с BOM для табличных редакторов. Фина
 нужен `reportlab` из `requirements-docs.txt` и системные шрифты. На macOS
 используются Times New Roman и Arial; предусмотрены Windows и DejaVu на Linux.
 Путь к папке с подходящими шрифтами можно задать переменной `D7_FONT_DIR`.
+По умолчанию PDF создаются без персональных данных. Для локальной версии
+предусмотрены параметры `--student`, `--group` и `--instructor`. Отдельную папку
+для локальной копии задают параметром `--output-dir`.
 
 ```sh
 python3 -m pip install -r requirements-docs.txt
@@ -142,7 +145,7 @@ python3 tools/build_documents.py
 ```
 
 Репозиторий: [https://github.com/aqqquabborn/stroyplan-d7](https://github.com/aqqquabborn/stroyplan-d7).
-Ветка `main`, тег `v1.0.1`.
+Ветка `main`, тег `v1.0.2`.
 
 ```sh
 git clone https://github.com/aqqquabborn/stroyplan-d7.git
